@@ -1,0 +1,19 @@
+# Virtual environments
+crisp_env/
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# IDE
+.vscode/
+
+# Temporary files
+*.log
+.ipynb_checkpoints/
